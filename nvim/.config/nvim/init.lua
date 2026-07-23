@@ -1,5 +1,0 @@
-require('options')
-require('plugins')
-require('keybinds')
-require('colors')
-require('lightline')
