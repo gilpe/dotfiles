@@ -1,0 +1,78 @@
+##############################################
+#                                            #
+#              OneDark Dark Theme            #
+#                                            #
+##############################################
+
+# Theme based on the ghostty "onedark-dark" palette:
+# https://github.com/mbadolato/iTerm2-Color-Schemes
+
+# This contains the theme config file for superfile! For more details see:
+# https://superfile.dev/configure/custom-theme/
+
+###############################################################################
+#                           Code Syntax Highlighting                          #
+###############################################################################
+
+# Find one you like at: https://github.com/alecthomas/chroma/blob/master/styles.
+
+code_syntax_highlight = "onedark"
+
+###############################################################################
+#                                 Base Colors                                 #
+###############################################################################
+
+#-- Full Screen
+full_screen_fg = "#e6efff"
+full_screen_bg = "#1e2127"
+
+#-- Gradient
+# Note: This currently only supports two colors.
+gradient_color = ["#61afef", "#c678dd"]
+directory_icon_color = ""
+
+#-- File Panel
+file_panel_fg = "#e6efff"
+file_panel_bg = "#1e2127"
+file_panel_border = "#5c6370"
+file_panel_border_active = "#61afef"
+file_panel_top_directory_icon = "#e5c07b"
+file_panel_top_path = "#e5c07b"
+file_panel_item_selected_fg = "#56b6c2"
+file_panel_item_selected_bg = "#2f333d"
+
+#-- Footer
+footer_fg = "#828997"
+footer_bg = "#1e2127"
+footer_border = "#5c6370"
+footer_border_active = "#98c379"
+
+#-- Sidebar
+sidebar_fg = "#828997"
+sidebar_bg = "#1e2127"
+sidebar_title = "#61afef"
+sidebar_border = "#5c6370"
+sidebar_border_active = "#e06c75"
+sidebar_item_selected_fg = "#56b6c2"
+sidebar_item_selected_bg = "#2f333d"
+sidebar_divider = "#5c6370"
+
+#-- Modals
+modal_fg = "#e6efff"
+modal_bg = "#2f333d"
+modal_border_active = "#56b6c2"
+modal_cancel_fg = "#1e2127"
+modal_cancel_bg = "#e06c75"
+modal_confirm_fg = "#1e2127"
+modal_confirm_bg = "#98c379"
+
+#-- Help Menu
+help_menu_hotkey = "#56b6c2"
+help_menu_title = "#c678dd"
+
+#-- Special
+cursor = "#828997"
+correct = "#98c379"
+error = "#e06c75"
+hint = "#61afef"
+cancel = "#e5c07b"
